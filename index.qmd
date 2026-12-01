@@ -1,0 +1,63 @@
+---
+title: "Peiyu He"
+pagetitle: "Peiyu He"
+image: images/profile.svg   # TODO: replace with images/profile.jpg (a square photo)
+about:
+  template: trestles
+  image-shape: round
+  image-width: 13em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:ph172@duke.edu
+    - icon: github
+      text: GitHub
+      href: https://github.com/xiaoshiziguoer
+    # TODO: uncomment and add your Google Scholar profile link
+    # - icon: mortarboard
+    #   text: Scholar
+    #   href: https://scholar.google.com/citations?user=XXXX
+---
+
+**Ph.D. student in Biostatistics**<br>
+Department of Biostatistics and Bioinformatics, Duke University
+
+I am a Ph.D. student at Duke University, advised by Fan Li. My research is in
+causal inference, with a focus on overlap and weighting, continuous treatments,
+interference and synthetic control, and survival outcomes. Before Duke, I received
+an M.S. in Statistics from Peking University, advised by Wang Miao, and a B.S. in
+Statistics, with a minor in Economics, also from Peking University.
+
+## Research interests
+
+- **Causal inference:** overlap, weighting, continuous treatments, confounding,
+  interference, synthetic control
+- Econometrics, semiparametrics, data fusion
+- Machine learning and artificial intelligence
+
+## News
+
+- **Feb 2027** — Giving a contributed talk and a poster at the American Causal
+  Inference Conference (ACIC) in Pittsburgh, with an ACIC travel award.
+- **Nov 2026** — [A robust regression approach to synthetic control with interference](https://doi.org/10.1080/01621459.2026.2761034)
+  is published online in the *Journal of the American Statistical Association*.
+- **Aug 2026** — Contributed talk at the Joint Statistical Meetings in Boston.
+- **May 2026** — New preprint: [Causal inference with ordinal outcomes](https://arxiv.org/abs/2605.11415),
+  with the R package [ordinalCI](https://github.com/xiaoshiziguoer/ordinalCI).
+
+## Education
+
+**Duke University** · Ph.D. in Biostatistics · 2025–present
+
+**Peking University** · M.S. in Statistics, Center for Data Science · 2022–2025
+
+**Peking University** · B.S. in Statistics, School of Mathematical Sciences;
+minor in Economics, National School of Development · 2018–2022
+
+## Honors and awards
+
+- Travel Award, 2027 American Causal Inference Conference (2026)
+- Dean's Scholarship, Duke University School of Medicine (2026)
+- Travel Award, IMSI workshop on Model Transportability and Data Integration (2026)
+- Best Poster Award, 8th Peking–Tsinghua Joint Statistics Colloquium (2024)
+- Silver Medal, 33rd China Mathematics Olympiad (2017)

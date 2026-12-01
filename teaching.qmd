@@ -1,0 +1,15 @@
+---
+title: "Teaching & Service"
+---
+
+## Teaching assistant, Duke University
+
+- **Probability** · Fall 2025, Fall 2026
+- **Observational Studies** · Spring 2026
+
+## Service
+
+- **Working-group co-leader**, Causal Inference in Networks, Rhodes iiD Pop-Up
+  Institute on Learning in Networks, Duke University (Fall 2026)
+- **Reviewer** for *Biometrics*, *Journal of the American Statistical Association*,
+  *Journal of Biopharmaceutical Statistics*, *Observational Studies*, and *Statistica Sinica*

@@ -1,0 +1,33 @@
+---
+title: "Talks"
+---
+
+## Upcoming
+
+- **Feb 2027** · American Causal Inference Conference (ACIC), Pittsburgh, PA<br>
+  Contributed talk: *A robust regression approach to synthetic control with interference*
+- **Feb 2027** · American Causal Inference Conference (ACIC), Pittsburgh, PA<br>
+  Poster: *Addressing limited overlap in causal inference with continuous treatments*
+
+## Past
+
+- **Aug 2026** · Joint Statistical Meetings, Boston, MA<br>
+  Contributed talk: *A robust regression approach to synthetic control with interference*
+- **Jun 2026** · IMSI: New Horizons on Model Transportability and Data Integration, Chicago, IL<br>
+  Poster and lightning talk: *Learning individualized treatment rules for a target population with right-censored survival outcomes*
+- **Apr 2026** · Duke Industry Statistics Symposium, Cary, NC<br>
+  Poster: *A robust regression approach to synthetic control with interference*
+- **Apr 2026** · Duke Statistics department poster event<br>
+  Poster: *Causal inference with ordinal outcomes: copula-based identification, estimation and sensitivity analysis*
+- **Mar 2026** · ENAR Spring Meeting, Indianapolis, IN<br>
+  Contributed talk: *A robust regression approach to synthetic control with interference*
+- **Mar 2026** · Duke Biostatistics 900 seminar<br>
+  Talk: *Causal inference with ordinal outcomes: copula-based identification, estimation and sensitivity analysis*
+- **Jul 2025** · 3rd Joint Conference on Statistics and Data Science in China, Hangzhou<br>
+  Contributed talk: *Learning individualized treatment rules for a target population with right-censored survival outcomes*
+- **Jul 2024** · 2nd Joint Conference on Statistics and Data Science in China, Kunming<br>
+  Contributed talk: *A robust regression approach to synthetic control with interference*
+- **Jun 2024** · 8th Peking–Tsinghua Joint Statistics Colloquium, Tsinghua University<br>
+  Poster and lightning talk: *A robust regression approach to synthetic control with interference* (Best Poster Award)
+- **Jun 2024** · 25th Youth Probability and Statistics Conference, China<br>
+  Contributed talk: *A robust regression approach to synthetic control with interference*
