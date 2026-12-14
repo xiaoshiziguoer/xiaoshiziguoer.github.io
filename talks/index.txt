@@ -1,0 +1,73 @@
+1:"$Sreact.fragment"
+3:I[7558,["615","static/chunks/615-4d3a2b0922041f0c.js","619","static/chunks/619-9168df9c2a29b74b.js","310","static/chunks/310-e331d309ebd695f5.js","177","static/chunks/app/layout-8cb75379e89d1c3f.js"],"ThemeProvider"]
+4:I[611,["615","static/chunks/615-4d3a2b0922041f0c.js","619","static/chunks/619-9168df9c2a29b74b.js","310","static/chunks/310-e331d309ebd695f5.js","177","static/chunks/app/layout-8cb75379e89d1c3f.js"],"LocaleProvider"]
+5:I[552,["615","static/chunks/615-4d3a2b0922041f0c.js","619","static/chunks/619-9168df9c2a29b74b.js","310","static/chunks/310-e331d309ebd695f5.js","177","static/chunks/app/layout-8cb75379e89d1c3f.js"],"default"]
+b:I[7150,[],""]
+:HL["/_next/static/css/2296418052571a99.css","style"]
+2:T5c3,
+    try {
+      const cfg = {"enabled":false,"locales":["en"],"defaultLocale":"en","mode":"fixed","fixedLocale":"en","persist":false,"switcher":false,"labels":{"en":"en"}};
+      const storageKey = 'locale-storage';
+      const normalize = (value) => typeof value === 'string' ? value.trim().replace('_', '-').toLowerCase() : '';
+      const matchLocale = (candidate) => {
+        const normalized = normalize(candidate);
+        if (!normalized) return null;
+        if (cfg.locales.includes(normalized)) return normalized;
+        const language = normalized.split('-')[0];
+        if (cfg.locales.includes(language)) return language;
+        return null;
+      };
+
+      let resolved = null;
+
+      if (!cfg.enabled) {
+        resolved = cfg.defaultLocale;
+      } else if (cfg.persist) {
+        resolved = matchLocale(localStorage.getItem(storageKey));
+      }
+
+      if (!resolved) {
+        if (cfg.mode === 'fixed') {
+          resolved = cfg.fixedLocale;
+        } else {
+          resolved = matchLocale(navigator.language);
+        }
+      }
+
+      if (!resolved) {
+        resolved = cfg.defaultLocale;
+      }
+
+      const root = document.documentElement;
+      root.lang = resolved;
+      root.setAttribute('data-locale', resolved);
+
+      if (cfg.persist) {
+        localStorage.setItem(storageKey, resolved);
+      }
+    } catch (e) {
+      const root = document.documentElement;
+      root.lang = 'en';
+      root.setAttribute('data-locale', 'en');
+    }
+  0:{"P":null,"b":"aVbIeeA8RnG3y5OgDI8Fm","p":"","c":["","talks",""],"i":false,"f":[[["",{"children":[["slug","talks","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2296418052571a99.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"scroll-smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n              try {\n                const theme = localStorage.getItem('theme-storage');\n                const parsed = theme ? JSON.parse(theme) : null;\n                const setting = parsed?.state?.theme || 'system';\n                const prefersDark = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;\n                const effective = setting === 'dark' ? 'dark' : (setting === 'light' ? 'light' : (prefersDark ? 'dark' : 'light'));\n                var root = document.documentElement;\n                root.classList.add(effective);\n                root.setAttribute('data-theme', effective);\n              } catch (e) {\n                var root = document.documentElement;\n                root.classList.add('light');\n                root.setAttribute('data-theme', 'light');\n              }\n            "}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"font-sans antialiased","children":["$","$L3",null,{"children":["$","$L4",null,{"config":{"enabled":false,"locales":["en"],"defaultLocale":"en","mode":"fixed","fixedLocale":"en","persist":false,"switcher":false,"labels":{"en":"en"}},"children":[["$","$L5",null,{"items":[{"title":"About","type":"page","target":"about","href":"/"},{"title":"Publications","type":"page","target":"publications","href":"/publications"},{"title":"Research","type":"page","target":"research","href":"/research"},{"title":"Talks","type":"page","target":"talks","href":"/talks"},{"title":"Awards","type":"page","target":"awards","href":"/awards"},{"title":"Teaching","type":"page","target":"teaching","href":"/teaching"}],"siteTitle":"Peiyu He","enableOnePageMode":false,"i18n":"$0:f:0:1:1:props:children:1:props:children:1:props:children:props:children:props:config","itemsByLocale":{"en":[{"title":"About","type":"page","target":"about","href":"/"},{"title":"Publications","type":"page","target":"publications","href":"/publications"},{"title":"Research","type":"page","target":"research","href":"/research"},{"title":"Talks","type":"page","target":"talks","href":"/talks"},{"title":"Awards","type":"page","target":"awards","href":"/awards"},{"title":"Teaching","type":"page","target":"teaching","href":"/teaching"}]},"siteTitleByLocale":{"en":"Peiyu He"}}],"$L6","$L7"]}]}]}]]}]]}],{"children":[["slug","talks","d"],"$L8",{"children":["__PAGE__","$L9",{},null,false]},null,false]},null,false],"$La",false]],"m":"$undefined","G":["$b",[]],"s":false,"S":true}
+c:I[9766,[],""]
+d:I[8924,[],""]
+e:I[7923,["615","static/chunks/615-4d3a2b0922041f0c.js","619","static/chunks/619-9168df9c2a29b74b.js","310","static/chunks/310-e331d309ebd695f5.js","177","static/chunks/app/layout-8cb75379e89d1c3f.js"],"default"]
+10:I[4431,[],"OutletBoundary"]
+12:I[5278,[],"AsyncMetadataOutlet"]
+14:I[4431,[],"ViewportBoundary"]
+16:I[4431,[],"MetadataBoundary"]
+17:"$Sreact.suspense"
+6:["$","main",null,{"className":"min-h-screen pt-16 lg:pt-20","children":["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]
+7:["$","$Le",null,{"lastUpdated":"December 14, 2026","lastUpdatedByLocale":{"en":"$undefined"},"defaultLocale":"en"}]
+8:["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+9:["$","$1","c",{"children":["$Lf",null,["$","$L10",null,{"children":["$L11",["$","$L12",null,{"promise":"$@13"}]]}]]}]
+a:["$","$1","h",{"children":[null,[["$","$L14",null,{"children":"$L15"}],null],["$","$L16",null,{"children":["$","div",null,{"hidden":true,"children":["$","$17",null,{"fallback":null,"children":"$L18"}]}]}]]}]
+19:I[5421,["615","static/chunks/615-4d3a2b0922041f0c.js","140","static/chunks/140-60916678dfd04ecb.js","681","static/chunks/681-80a4f6893b6a9fc0.js","182","static/chunks/app/%5Bslug%5D/page-cf76198717d785c5.js"],"default"]
+f:["$","$L19",null,{"dataByLocale":{"en":{"type":"card","config":{"type":"card","title":"Talks","description":"Conference talks and posters, grouped by paper.","items":[{"title":"Addressing limited overlap in causal inference with continuous treatments","content":"- **Feb 2027** · American Causal Inference Conference, Pittsburgh, PA · Poster (forthcoming)\n"},{"title":"A robust regression approach to synthetic control with interference","content":"- **Feb 2027** · American Causal Inference Conference, Pittsburgh, PA · Contributed talk (forthcoming)\n- **Jan 2027** · International Conference on Health Policy Statistics, Annapolis, MD · Invited talk (forthcoming)\n- **Aug 2026** · Joint Statistical Meetings, Boston, MA · Contributed talk\n- **Apr 2026** · Duke Industry Statistics Symposium, Cary, NC · Poster\n- **Mar 2026** · ENAR Spring Meeting, Indianapolis, IN · Contributed talk\n- **Jul 2024** · 2nd Joint Conference on Statistics and Data Science in China, Kunming · Contributed talk\n- **Jun 2024** · 8th Peking–Tsinghua Joint Statistics Colloquium, Tsinghua University · Poster and lightning talk\n- **Jun 2024** · 25th Youth Probability and Statistics Conference, China · Contributed talk\n"},{"title":"Learning individualized treatment rules for a target population with right-censored survival outcomes","content":"- **Jun 2026** · IMSI: New Horizons on Model Transportability and Data Integration, Chicago, IL · Poster and lightning talk\n- **Jul 2025** · 3rd Joint Conference on Statistics and Data Science in China, Hangzhou · Contributed talk\n"},{"title":"Causal inference with ordinal outcomes: copula-based identification, estimation and sensitivity analysis","content":"- **Apr 2026** · Duke Statistics department poster event · Poster\n- **Mar 2026** · Duke Biostatistics 900 seminar · Talk\n"}]}}},"defaultLocale":"en"}]
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+11:null
+1a:I[622,[],"IconMark"]
+13:{"metadata":[["$","title","0",{"children":"Talks | Peiyu He"}],["$","meta","1",{"name":"description","content":"Conference talks and posters, grouped by paper."}],["$","meta","2",{"name":"author","content":"Peiyu He"}],["$","meta","3",{"name":"keywords","content":"Peiyu He,PhD,Research,Duke University"}],["$","meta","4",{"name":"creator","content":"Peiyu He"}],["$","meta","5",{"name":"publisher","content":"Peiyu He"}],["$","meta","6",{"property":"og:title","content":"Peiyu He"}],["$","meta","7",{"property":"og:description","content":"Peiyu He is a Ph.D. student in Biostatistics at Duke University working on causal inference."}],["$","meta","8",{"property":"og:site_name","content":"Peiyu He's Academic Website"}],["$","meta","9",{"property":"og:locale","content":"en_US"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"Peiyu He"}],["$","meta","13",{"name":"twitter:description","content":"Peiyu He is a Ph.D. student in Biostatistics at Duke University working on causal inference."}],["$","link","14",{"rel":"icon","href":"/favicon.svg"}],["$","$L1a","15",{}]],"error":null,"digest":"$undefined"}
+18:"$13:metadata"

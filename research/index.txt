@@ -1,0 +1,85 @@
+1:"$Sreact.fragment"
+3:I[7558,["615","static/chunks/615-4d3a2b0922041f0c.js","619","static/chunks/619-9168df9c2a29b74b.js","310","static/chunks/310-e331d309ebd695f5.js","177","static/chunks/app/layout-8cb75379e89d1c3f.js"],"ThemeProvider"]
+4:I[611,["615","static/chunks/615-4d3a2b0922041f0c.js","619","static/chunks/619-9168df9c2a29b74b.js","310","static/chunks/310-e331d309ebd695f5.js","177","static/chunks/app/layout-8cb75379e89d1c3f.js"],"LocaleProvider"]
+5:I[552,["615","static/chunks/615-4d3a2b0922041f0c.js","619","static/chunks/619-9168df9c2a29b74b.js","310","static/chunks/310-e331d309ebd695f5.js","177","static/chunks/app/layout-8cb75379e89d1c3f.js"],"default"]
+b:I[7150,[],""]
+:HL["/_next/static/css/2296418052571a99.css","style"]
+2:T5c3,
+    try {
+      const cfg = {"enabled":false,"locales":["en"],"defaultLocale":"en","mode":"fixed","fixedLocale":"en","persist":false,"switcher":false,"labels":{"en":"en"}};
+      const storageKey = 'locale-storage';
+      const normalize = (value) => typeof value === 'string' ? value.trim().replace('_', '-').toLowerCase() : '';
+      const matchLocale = (candidate) => {
+        const normalized = normalize(candidate);
+        if (!normalized) return null;
+        if (cfg.locales.includes(normalized)) return normalized;
+        const language = normalized.split('-')[0];
+        if (cfg.locales.includes(language)) return language;
+        return null;
+      };
+
+      let resolved = null;
+
+      if (!cfg.enabled) {
+        resolved = cfg.defaultLocale;
+      } else if (cfg.persist) {
+        resolved = matchLocale(localStorage.getItem(storageKey));
+      }
+
+      if (!resolved) {
+        if (cfg.mode === 'fixed') {
+          resolved = cfg.fixedLocale;
+        } else {
+          resolved = matchLocale(navigator.language);
+        }
+      }
+
+      if (!resolved) {
+        resolved = cfg.defaultLocale;
+      }
+
+      const root = document.documentElement;
+      root.lang = resolved;
+      root.setAttribute('data-locale', resolved);
+
+      if (cfg.persist) {
+        localStorage.setItem(storageKey, resolved);
+      }
+    } catch (e) {
+      const root = document.documentElement;
+      root.lang = 'en';
+      root.setAttribute('data-locale', 'en');
+    }
+  0:{"P":null,"b":"aVbIeeA8RnG3y5OgDI8Fm","p":"","c":["","research",""],"i":false,"f":[[["",{"children":[["slug","research","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2296418052571a99.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"scroll-smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n              try {\n                const theme = localStorage.getItem('theme-storage');\n                const parsed = theme ? JSON.parse(theme) : null;\n                const setting = parsed?.state?.theme || 'system';\n                const prefersDark = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;\n                const effective = setting === 'dark' ? 'dark' : (setting === 'light' ? 'light' : (prefersDark ? 'dark' : 'light'));\n                var root = document.documentElement;\n                root.classList.add(effective);\n                root.setAttribute('data-theme', effective);\n              } catch (e) {\n                var root = document.documentElement;\n                root.classList.add('light');\n                root.setAttribute('data-theme', 'light');\n              }\n            "}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"font-sans antialiased","children":["$","$L3",null,{"children":["$","$L4",null,{"config":{"enabled":false,"locales":["en"],"defaultLocale":"en","mode":"fixed","fixedLocale":"en","persist":false,"switcher":false,"labels":{"en":"en"}},"children":[["$","$L5",null,{"items":[{"title":"About","type":"page","target":"about","href":"/"},{"title":"Publications","type":"page","target":"publications","href":"/publications"},{"title":"Research","type":"page","target":"research","href":"/research"},{"title":"Talks","type":"page","target":"talks","href":"/talks"},{"title":"Awards","type":"page","target":"awards","href":"/awards"},{"title":"Teaching","type":"page","target":"teaching","href":"/teaching"}],"siteTitle":"Peiyu He","enableOnePageMode":false,"i18n":"$0:f:0:1:1:props:children:1:props:children:1:props:children:props:children:props:config","itemsByLocale":{"en":[{"title":"About","type":"page","target":"about","href":"/"},{"title":"Publications","type":"page","target":"publications","href":"/publications"},{"title":"Research","type":"page","target":"research","href":"/research"},{"title":"Talks","type":"page","target":"talks","href":"/talks"},{"title":"Awards","type":"page","target":"awards","href":"/awards"},{"title":"Teaching","type":"page","target":"teaching","href":"/teaching"}]},"siteTitleByLocale":{"en":"Peiyu He"}}],"$L6","$L7"]}]}]}]]}]]}],{"children":[["slug","research","d"],"$L8",{"children":["__PAGE__","$L9",{},null,false]},null,false]},null,false],"$La",false]],"m":"$undefined","G":["$b",[]],"s":false,"S":true}
+c:I[9766,[],""]
+d:I[8924,[],""]
+e:I[7923,["615","static/chunks/615-4d3a2b0922041f0c.js","619","static/chunks/619-9168df9c2a29b74b.js","310","static/chunks/310-e331d309ebd695f5.js","177","static/chunks/app/layout-8cb75379e89d1c3f.js"],"default"]
+10:I[4431,[],"OutletBoundary"]
+12:I[5278,[],"AsyncMetadataOutlet"]
+14:I[4431,[],"ViewportBoundary"]
+16:I[4431,[],"MetadataBoundary"]
+17:"$Sreact.suspense"
+6:["$","main",null,{"className":"min-h-screen pt-16 lg:pt-20","children":["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]
+7:["$","$Le",null,{"lastUpdated":"December 14, 2026","lastUpdatedByLocale":{"en":"$undefined"},"defaultLocale":"en"}]
+8:["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+9:["$","$1","c",{"children":["$Lf",null,["$","$L10",null,{"children":["$L11",["$","$L12",null,{"promise":"$@13"}]]}]]}]
+a:["$","$1","h",{"children":[null,[["$","$L14",null,{"children":"$L15"}],null],["$","$L16",null,{"children":["$","div",null,{"hidden":true,"children":["$","$17",null,{"fallback":null,"children":"$L18"}]}]}]]}]
+19:I[5421,["615","static/chunks/615-4d3a2b0922041f0c.js","140","static/chunks/140-60916678dfd04ecb.js","681","static/chunks/681-80a4f6893b6a9fc0.js","182","static/chunks/app/%5Bslug%5D/page-cf76198717d785c5.js"],"default"]
+1a:T453,- Traced unstable dose–response estimation to limited overlap; proposed a curve-overlap framework and introduced overlap indices to measure overlap; identified two ways curve overlap fails despite pointwise overlap holding and showed that standard design models, such as the normal linear model and its natural extensions, can easily lose it.
+- Characterized all target populations with curve overlap and derived the variance-optimal overlap population, which extends overlap weighting to curves by excluding profiles without curve overlap and down-weighting weak ones.
+- Generalized optimal trimming to continuous treatments with a closed-form, distribution-adaptive rule, also useful for binary treatments.
+- Developed design-stage diagnostics to assess curve overlap and guide the choice of both the target population and the treatment range.
+- Developed kernel-smoothed overlap- and trimming-weighted estimators that greatly improve robustness in a simulated job-training study and extensive numerical experiments.
+- Led core theory and methodological development; drafted and revised the manuscript.
+1b:T472,- Developed a novel robust regression perspective to address potential interference in comparative case studies, casting interference effects as a sparse outlier vector in an otherwise linear model and identifying both direct and interference effects with only coarse sparsity information about the interference structure; complemented the synthetic control literature on unknown, contaminated donor pools.
+- Developed identification conditions and a two-stage estimation procedure with theoretical guarantees under a wide variety of asymptotic regimes and panel data structures.
+- Evaluated the impact of the US embassy relocation to Jerusalem on conflict levels in Middle Eastern countries and of Beijing's orange-alert air quality policy on PM2.5 concentrations, providing insights into interference effects.
+- Led core theory and methodological development; independently completed data collection, cleaning, and analysis; drafted the initial manuscript and led the revision process.
+
+Paper: [Journal of the American Statistical Association](https://doi.org/10.1080/01621459.2026.2761034) · [arXiv](https://arxiv.org/abs/2411.01249)
+f:["$","$L19",null,{"dataByLocale":{"en":{"type":"card","config":{"type":"card","title":"Research","description":"Selected research projects.","items":[{"title":"Limited overlap with continuous treatments","subtitle":"Advisors: Fan Li, Duke University; Peng Ding, University of California, Berkeley","date":"May 2026 – Present","content":"$1a"},{"title":"Synthetic control with interference","subtitle":"Advisor: Wang Miao, Peking University","date":"Sep 2022 – Nov 2026","content":"$1b"},{"title":"Causal inference with ordinal outcomes","subtitle":"Advisor: Fan Li, Duke University","date":"Feb – May 2026","content":"- Built a cross-world copula framework to identify, estimate, and assess the sensitivity of otherwise unidentifiable individual treatment-benefit probabilities; interpreted the sensitivity parameter via ordinal regression models.\n- Derived efficient influence functions and one-step estimators that allow flexibly learned nuisance functions; developed sensitivity analyses for the copula and unmeasured confounding, bridging partial identification and point estimation.\n- Led core theory and methods; conducted simulations and a China Family Panel Studies analysis of psychological health; drafted the manuscript and developed the R package `ordinalCI`.\n\nPaper: [arXiv](https://arxiv.org/abs/2605.11415) · Software: [ordinalCI](https://github.com/xiaoshiziguoer/ordinalCI)\n"},{"title":"Generalizing treatment rules for survival outcomes","subtitle":"Advisor: Guanhua Chen, University of Wisconsin–Madison","date":"Jul 2024 – Present","content":"- Developed distributional covariate balancing weights that jointly address confounding, covariate shift, and censoring when generalizing ITRs to a target population; connected classical Kaplan–Meier redistribution with modern covariate balancing to design robust weights for causal survival analysis.\n- Led core methods; conducted simulations, analyzed MIMIC-IV data, and drafted working papers.\n"}]}}},"defaultLocale":"en"}]
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+11:null
+1c:I[622,[],"IconMark"]
+13:{"metadata":[["$","title","0",{"children":"Research | Peiyu He"}],["$","meta","1",{"name":"description","content":"Selected research projects."}],["$","meta","2",{"name":"author","content":"Peiyu He"}],["$","meta","3",{"name":"keywords","content":"Peiyu He,PhD,Research,Duke University"}],["$","meta","4",{"name":"creator","content":"Peiyu He"}],["$","meta","5",{"name":"publisher","content":"Peiyu He"}],["$","meta","6",{"property":"og:title","content":"Peiyu He"}],["$","meta","7",{"property":"og:description","content":"Peiyu He is a Ph.D. student in Biostatistics at Duke University working on causal inference."}],["$","meta","8",{"property":"og:site_name","content":"Peiyu He's Academic Website"}],["$","meta","9",{"property":"og:locale","content":"en_US"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"Peiyu He"}],["$","meta","13",{"name":"twitter:description","content":"Peiyu He is a Ph.D. student in Biostatistics at Duke University working on causal inference."}],["$","link","14",{"rel":"icon","href":"/favicon.svg"}],["$","$L1c","15",{}]],"error":null,"digest":"$undefined"}
+18:"$13:metadata"
