@@ -1,0 +1,29 @@
+# Newest first. Dates are shown exactly as written.
+
+[[news]]
+date = "2027-02"
+content = "Contributed talk and poster at the American Causal Inference Conference in Pittsburgh, PA, with a travel award."
+
+[[news]]
+date = "2027-01"
+content = "Invited talk at the International Conference on Health Policy Statistics in Annapolis, MD. Received a Student Paper Award from the conference."
+
+[[news]]
+date = "2026-11"
+content = "“A robust regression approach to synthetic control with interference” is published online in the Journal of the American Statistical Association (Theory and Methods)."
+
+[[news]]
+date = "2026-08"
+content = "Contributed talk at the Joint Statistical Meetings in Boston, MA."
+
+[[news]]
+date = "2026-06"
+content = "Poster and lightning talk at the IMSI workshop on Model Transportability and Data Integration in Chicago, IL, with a travel award."
+
+[[news]]
+date = "2026-05"
+content = "New preprint on arXiv: “Causal inference with ordinal outcomes: copula-based identification, estimation and sensitivity analysis,” with the R package ordinalCI."
+
+[[news]]
+date = "2025-08"
+content = "Started my Ph.D. in Biostatistics at Duke University."

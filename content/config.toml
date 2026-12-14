@@ -1,0 +1,66 @@
+[site]
+title = "Peiyu He"
+description = "Peiyu He is a Ph.D. student in Biostatistics at Duke University working on causal inference."
+favicon = "/favicon.svg"
+# Optional: last_updated = "December 14, 2026"
+# When it is left out, the footer shows the date the site was last built.
+
+[author]
+name = "Peiyu He"
+title = "Ph.D. Student in Biostatistics"
+institution = "Duke University"
+# Replace public/avatar.svg with a photo (e.g. public/avatar.jpg) and update this path.
+avatar = "/avatar.svg"
+
+[social]
+# Contact links shown under the name (leave out or delete a line to hide it)
+email = "ph172@duke.edu"
+github = "https://github.com/xiaoshiziguoer"
+# google_scholar = "https://scholar.google.com/citations?user=XXXXXXXX"
+# orcid = "https://orcid.org/0000-0000-0000-0000"
+# linkedin = "https://www.linkedin.com/in/..."
+
+[features]
+enable_likes = false
+enable_one_page_mode = false
+
+[i18n]
+enabled = false
+locales = ["en"]
+default_locale = "en"
+
+[[navigation]]
+title = "About"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "Publications"
+type = "page"
+target = "publications"
+href = "/publications"
+
+[[navigation]]
+title = "Research"
+type = "page"
+target = "research"
+href = "/research"
+
+[[navigation]]
+title = "Talks"
+type = "page"
+target = "talks"
+href = "/talks"
+
+[[navigation]]
+title = "Awards"
+type = "page"
+target = "awards"
+href = "/awards"
+
+[[navigation]]
+title = "Teaching"
+type = "page"
+target = "teaching"
+href = "/teaching"

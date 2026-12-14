@@ -1,0 +1,22 @@
+type = "card"
+title = "Teaching and Academic Service"
+
+[[items]]
+title = "Probability"
+subtitle = "Teaching Assistant, Duke University"
+date = "Fall 2025, Fall 2026"
+
+[[items]]
+title = "Observational Studies"
+subtitle = "Teaching Assistant, Duke University"
+date = "Spring 2026"
+
+[[items]]
+title = "Invited Reviewer"
+subtitle = "Academic service"
+content = "*Biometrics*; *Journal of Biopharmaceutical Statistics*; *Statistica Sinica*; *Journal of the American Statistical Association*; *Observational Studies*; *The Annals of Statistics*"
+
+[[items]]
+title = "Working-Group Co-Leader"
+subtitle = "Causal Inference in Networks, Rhodes iiD Pop-Up Institute on Learning in Networks, Duke University"
+date = "Fall 2026"

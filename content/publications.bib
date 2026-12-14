@@ -1,0 +1,66 @@
+% How entries are shown on the site (do not use the at-sign in these comment lines):
+%   - "article" and other published entry types appear under Journal Articles, newest first.
+%   - "unpublished" entries appear under Manuscripts, in the order written here.
+%   - selected: set to true to also show the entry on the home page.
+%   - description: one- or two-sentence summary shown under the entry.
+%   - note: shown after the venue and year, e.g. in press.
+%   - eprint together with archiveprefix arXiv adds an arXiv button; doi adds a DOI button;
+%     code (a link) adds a Code button; abstract adds an Abstract button.
+%   - A hash sign after an author's name underlines it (equal contribution).
+
+@article{he2026robust,
+  title = {A robust regression approach to synthetic control with interference},
+  author = {Peiyu He# and Yilin Li# and Xu Shi and Wang Miao},
+  journal = {Journal of the American Statistical Association},
+  year = {2026},
+  month = nov,
+  doi = {10.1080/01621459.2026.2761034},
+  eprint = {2411.01249},
+  archiveprefix = {arXiv},
+  note = {Theory and Methods, in press},
+  description = {We study synthetic control with donor pools contaminated by unknown interference, enabling formal inference on both direct and interference effects under minimal assumptions.},
+  abstract = {Synthetic control methods are widely used for policy evaluation, but most existing approaches rule out interference among units, compromising validity when such effects are present. We develop a framework that accommodates contaminated donor pools and unknown interference patterns through two stages: factor-model adjustment for unobserved confounding, followed by robust regression in which direct and interference effects appear as a sparse outlier component. We study two asymptotic regimes. When the number of units is fixed and at least half are unaffected by interference, high-breakdown robust regression yields consistent identification of valid controls and asymptotically normal inference. When the number of units diverges, we allow for sparse large and dense weak interference, with robust M-estimation remaining valid even when the post-intervention period is short. Unlike existing approaches requiring prespecification of valid controls or parametric modeling of interference, our framework relies only on coarse sparsity information and enables formal inference on both direct and interference effects. We assess the proposed methods through simulations and two empirical applications. An analysis of the US embassy relocation to Jerusalem reveals significant interference effects on conflict outcomes in Jordan, and an analysis of Beijing's air pollution policy uncovers spatial interference patterns consistent with prevailing wind directions.},
+  selected = {true}
+}
+
+@unpublished{he2026ordinal,
+  title = {Causal inference with ordinal outcomes: copula-based identification, estimation and sensitivity analysis},
+  author = {Peiyu He and Fan Li},
+  year = {2026},
+  eprint = {2605.11415},
+  archiveprefix = {arXiv},
+  note = {Under review at JASA},
+  code = {https://github.com/xiaoshiziguoer/ordinalCI},
+  description = {We identify the probability of beneficial treatment for ordinal outcomes through an interpretable copula-based sensitivity analysis, bridging partial identification and point estimation.},
+  abstract = {In causal inference with ordinal outcomes, several interpretable estimands are functions of the probability that the potential outcome under one treatment is larger than that under another treatment for the same unit. This probability depends on the joint distribution of both potential outcomes and is generally not identifiable. Existing work has focused on sharp bounds of this probability based on partial identification, but bounds are often too wide to be informative. We propose a copula-based method that links the identifiable marginal distributions of the potential outcomes via a parametric copula, treating the copula association parameter as a sensitivity parameter. With a fixed copula parameter, the estimands become identified functionals of the observed data. Working under unconfoundedness, we derive the efficient influence function in the nonparametric model and construct one-step estimators that accommodate flexible nuisance estimation. The resulting procedure is rate-doubly-robust and attains the semiparametric efficiency bound under standard conditions. Varying the copula parameter yields a sensitivity curve with point-wise confidence bands that typically lie within the sharp bounds, providing an interpretable bridge between partial identification and point estimation. We further provide a comprehensive sensitivity analysis with respect to both the copula specification and the unconfoundedness assumption. We develop an associated R package ordinalCI.},
+  selected = {true}
+}
+
+@unpublished{he2026overlap,
+  title = {Addressing limited overlap in causal inference with continuous treatments},
+  author = {Peiyu He and Peng Ding and Fan Li},
+  year = {2026+},
+  description = {We uncover overlap issues intrinsic to common dose–response estimation practice, and develop a theory that characterizes limited overlap together with systematic solutions to address it.},
+  selected = {true}
+}
+
+@unpublished{he2027trimming,
+  title = {Automatic propensity score trimming for continuous treatments in observational studies},
+  author = {Peiyu He and C. Yang and Fan Li},
+  year = {2027+},
+  description = {We communicate the key concepts and methods of continuous overlap weights to a broader applied audience.}
+}
+
+@unpublished{he2027balance,
+  title = {Preserving covariate balance under censoring},
+  author = {Peiyu He and Guanhua Chen},
+  year = {2027+},
+  description = {We bridge classical Kaplan–Meier redistribution and modern machine learning, preserving covariate balance through follow-up without modeling censoring.}
+}
+
+@unpublished{he2027itr,
+  title = {Learning individualized treatment rules for a target population with right-censored survival outcomes},
+  author = {Peiyu He and Wang Miao and Guanhua Chen},
+  year = {2027+},
+  description = {We jointly address confounding, covariate shift, and outcome censoring through nonparametric covariate balancing weights to facilitate ITR learning.}
+}

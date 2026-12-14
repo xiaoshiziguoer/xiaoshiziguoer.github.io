@@ -1,0 +1,36 @@
+type = "card"
+title = "Talks"
+description = "Conference talks and posters, grouped by paper."
+
+[[items]]
+title = "Addressing limited overlap in causal inference with continuous treatments"
+content = """
+- **Feb 2027** · American Causal Inference Conference, Pittsburgh, PA · Poster (forthcoming)
+"""
+
+[[items]]
+title = "A robust regression approach to synthetic control with interference"
+content = """
+- **Feb 2027** · American Causal Inference Conference, Pittsburgh, PA · Contributed talk (forthcoming)
+- **Jan 2027** · International Conference on Health Policy Statistics, Annapolis, MD · Invited talk (forthcoming)
+- **Aug 2026** · Joint Statistical Meetings, Boston, MA · Contributed talk
+- **Apr 2026** · Duke Industry Statistics Symposium, Cary, NC · Poster
+- **Mar 2026** · ENAR Spring Meeting, Indianapolis, IN · Contributed talk
+- **Jul 2024** · 2nd Joint Conference on Statistics and Data Science in China, Kunming · Contributed talk
+- **Jun 2024** · 8th Peking–Tsinghua Joint Statistics Colloquium, Tsinghua University · Poster and lightning talk
+- **Jun 2024** · 25th Youth Probability and Statistics Conference, China · Contributed talk
+"""
+
+[[items]]
+title = "Learning individualized treatment rules for a target population with right-censored survival outcomes"
+content = """
+- **Jun 2026** · IMSI: New Horizons on Model Transportability and Data Integration, Chicago, IL · Poster and lightning talk
+- **Jul 2025** · 3rd Joint Conference on Statistics and Data Science in China, Hangzhou · Contributed talk
+"""
+
+[[items]]
+title = "Causal inference with ordinal outcomes: copula-based identification, estimation and sensitivity analysis"
+content = """
+- **Apr 2026** · Duke Statistics department poster event · Poster
+- **Mar 2026** · Duke Biostatistics 900 seminar · Talk
+"""

@@ -1,0 +1,32 @@
+type = "card"
+title = "Honors and Awards"
+
+[[items]]
+title = "Student Paper Award"
+subtitle = "2027 International Conference on Health Policy Statistics"
+date = "2026"
+
+[[items]]
+title = "Travel Award"
+subtitle = "2027 American Causal Inference Conference"
+date = "2026"
+
+[[items]]
+title = "Dean's Scholarship"
+subtitle = "Duke University School of Medicine"
+date = "2026"
+
+[[items]]
+title = "Travel Award"
+subtitle = "IMSI workshop on Model Transportability and Data Integration"
+date = "2026"
+
+[[items]]
+title = "Best Poster Award"
+subtitle = "8th Peking–Tsinghua Joint Statistics Colloquium"
+date = "2024"
+
+[[items]]
+title = "Silver Medal"
+subtitle = "33rd China Mathematics Olympiad"
+date = "2017"

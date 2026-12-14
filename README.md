@@ -1,35 +1,49 @@
-# Personal academic website (Quarto)
+# Peiyu He's academic website
 
-| File | What it is |
+Live at https://xiaoshiziguoer.github.io. Built on the [PRISM](https://github.com/xyjoey/PRISM)
+template (MIT license, see `LICENSE`), with a few changes listed at the bottom.
+
+## Where things are
+
+Everything you normally edit is in `content/`:
+
+| File | What it controls |
 |---|---|
-| `_quarto.yml` | Site title, navbar, theme, footer |
-| `index.qmd` | Home / About page (photo, bio, links) |
-| `research.qmd` | Publications, manuscripts, software |
-| `talks.qmd` | Talks and posters |
-| `teaching.qmd` | Teaching and service |
-| `images/` | Profile photo |
+| `config.toml` | Name, title, institution, photo, email and other links, menu |
+| `bio.md` | The "About" text on the home page |
+| `about.toml` | Research interests in the sidebar; which sections the home page shows |
+| `news.toml` | News items on the home page |
+| `education.md` | Education section on the home page |
+| `publications.bib` | Papers and manuscripts (the comments at the top explain the fields) |
+| `research.toml` | Research projects page |
+| `talks.toml` | Talks page |
+| `awards.toml` | Honors and awards page |
+| `teaching.toml` | Teaching and service page |
 
-Search for `TODO` to find what is still missing (photo, Google Scholar link).
+Images go in `public/`. To use a photo, save it as `public/avatar.jpg` and set
+`avatar = "/avatar.jpg"` in `content/config.toml`.
 
-## Preview locally
+## Preview on this computer
 
-    quarto preview
+    ./preview.sh
 
-## Publish to GitHub Pages (free)
+Then open http://localhost:3000. Edits to files in `content/` show up after a refresh.
+Press Ctrl+C in the terminal to stop.
 
-1. On GitHub, create a public repo named `xiaoshiziguoer.github.io`.
-2. Here:
-
-        git init && git add . && git commit -m "Initial site"
-        git branch -M main
-        git remote add origin https://github.com/xiaoshiziguoer/xiaoshiziguoer.github.io.git
-        git push -u origin main
-        quarto publish gh-pages
-
-3. On GitHub, go to Settings → Pages and set the source to the `gh-pages` branch.
-   The site goes live at `https://xiaoshiziguoer.github.io`.
-
-After you edit:
+## Publish
 
     git add . && git commit -m "Update" && git push
-    quarto publish gh-pages
+    ./publish.sh
+
+The first line saves your source files to GitHub. `./publish.sh` builds the site and puts
+it online. Stop the preview before publishing.
+
+## Notes
+
+- The build tools need Node.js 22 or newer. The scripts use a private copy in `.tools/`
+  (downloaded on first use), so nothing is installed system-wide.
+- The earlier Quarto version of the site is kept under the git tag `quarto-site`.
+- Changes made to the PRISM template for this site: Publications page split into
+  "Journal Articles" and "Manuscripts" with arXiv buttons, years such as "2026+", and
+  a `note` shown after the venue; fonts no longer loaded from an outside server;
+  "Last updated" in the footer is the build date; dependencies updated.

@@ -1,0 +1,3 @@
+I am a Ph.D. student in Biostatistics at Duke University, advised by Fan Li. Before Duke, I received an M.S. in Statistics from Peking University, advised by Wang Miao, and a B.S. in Statistics with a minor in Economics, also from Peking University.
+
+My research is in causal inference, with a focus on overlap and weighting, continuous treatments, interference and synthetic control, and survival outcomes. I develop methods for settings where treated and control groups barely overlap, where treatments are continuous doses rather than yes/no, where units affect one another, and where outcomes are ordinal or censored.
