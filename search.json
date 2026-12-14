@@ -1,0 +1,107 @@
+[
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching & Service",
+    "section": "",
+    "text": "Probability · Fall 2025, Fall 2026\nObservational Studies · Spring 2026"
+  },
+  {
+    "objectID": "teaching.html#teaching-assistant-duke-university",
+    "href": "teaching.html#teaching-assistant-duke-university",
+    "title": "Teaching & Service",
+    "section": "",
+    "text": "Probability · Fall 2025, Fall 2026\nObservational Studies · Spring 2026"
+  },
+  {
+    "objectID": "teaching.html#service",
+    "href": "teaching.html#service",
+    "title": "Teaching & Service",
+    "section": "Service",
+    "text": "Service\n\nWorking-group co-leader, Causal Inference in Networks, Rhodes iiD Pop-Up Institute on Learning in Networks, Duke University (Fall 2026)\nReviewer for Biometrics, Journal of the American Statistical Association, Journal of Biopharmaceutical Statistics, Observational Studies, and Statistica Sinica"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research develops methods for causal inference: what to do when treated and control groups barely overlap, when treatments are continuous doses rather than yes/no, when units affect each other (interference), and when outcomes are ordinal or censored.\n* denotes equal contribution."
+  },
+  {
+    "objectID": "research.html#publications",
+    "href": "research.html#publications",
+    "title": "Research",
+    "section": "Publications",
+    "text": "Publications\n\nA robust regression approach to synthetic control with interference P. He*, Y. Li*, X. Shi, and W. Miao Journal of the American Statistical Association, 2026, in press. Journal arXiv\nWe study synthetic control with donor pools contaminated by unknown interference, enabling formal inference on both direct and interference effects under minimal assumptions."
+  },
+  {
+    "objectID": "research.html#manuscripts",
+    "href": "research.html#manuscripts",
+    "title": "Research",
+    "section": "Manuscripts",
+    "text": "Manuscripts\n\nCausal inference with ordinal outcomes: copula-based identification, estimation and sensitivity analysis P. He and F. Li Under review at JASA. arXiv R package: ordinalCI\nWe identify the probability of beneficial treatment for ordinal outcomes through an interpretable copula-based sensitivity analysis, bridging partial identification and point estimation.\n\n\nAddressing limited overlap in causal inference with continuous treatments P. He, P. Ding, and F. Li\nWe uncover overlap issues intrinsic to common dose–response estimation practice, and develop a theory that characterizes limited overlap together with systematic solutions to address it.\n\n\nAutomatic propensity score trimming for continuous treatments in observational studies P. He, C. Yang, and F. Li\nWe communicate the key concepts and methods of continuous overlap weights to a broader applied audience.\n\n\nPreserving covariate balance under censoring P. He and G. Chen\nWe bridge classical Kaplan–Meier redistribution and modern machine learning, preserving covariate balance through follow-up without modeling censoring.\n\n\nLearning individualized treatment rules for a target population with right-censored survival outcomes P. He, W. Miao, and G. Chen\nWe jointly address confounding, covariate shift, and outcome censoring through nonparametric covariate balancing weights to facilitate ITR learning."
+  },
+  {
+    "objectID": "research.html#software",
+    "href": "research.html#software",
+    "title": "Research",
+    "section": "Software",
+    "text": "Software\n\nordinalCI (R) — causal inference with ordinal outcomes: copula-based identification, estimation and sensitivity analysis."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Peiyu He",
+    "section": "",
+    "text": "Ph.D. student in Biostatistics Department of Biostatistics and Bioinformatics, Duke University\nI am a Ph.D. student at Duke University, advised by Fan Li. My research is in causal inference, with a focus on overlap and weighting, continuous treatments, interference and synthetic control, and survival outcomes. Before Duke, I received an M.S. in Statistics from Peking University, advised by Wang Miao, and a B.S. in Statistics, with a minor in Economics, also from Peking University."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Peiyu He",
+    "section": "Research interests",
+    "text": "Research interests\n\nCausal inference: overlap, weighting, continuous treatments, confounding, interference, synthetic control\nEconometrics, semiparametrics, data fusion\nMachine learning and artificial intelligence"
+  },
+  {
+    "objectID": "index.html#news",
+    "href": "index.html#news",
+    "title": "Peiyu He",
+    "section": "News",
+    "text": "News\n\nFeb 2027 — Giving a contributed talk and a poster at the American Causal Inference Conference (ACIC) in Pittsburgh, with an ACIC travel award.\nNov 2026 — A robust regression approach to synthetic control with interference is published online in the Journal of the American Statistical Association.\nAug 2026 — Contributed talk at the Joint Statistical Meetings in Boston.\nMay 2026 — New preprint: Causal inference with ordinal outcomes, with the R package ordinalCI."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Peiyu He",
+    "section": "Education",
+    "text": "Education\nDuke University · Ph.D. in Biostatistics · 2025–present\nPeking University · M.S. in Statistics, Center for Data Science · 2022–2025\nPeking University · B.S. in Statistics, School of Mathematical Sciences; minor in Economics, National School of Development · 2018–2022"
+  },
+  {
+    "objectID": "index.html#honors-and-awards",
+    "href": "index.html#honors-and-awards",
+    "title": "Peiyu He",
+    "section": "Honors and awards",
+    "text": "Honors and awards\n\nTravel Award, 2027 American Causal Inference Conference (2026)\nDean’s Scholarship, Duke University School of Medicine (2026)\nTravel Award, IMSI workshop on Model Transportability and Data Integration (2026)\nBest Poster Award, 8th Peking–Tsinghua Joint Statistics Colloquium (2024)\nSilver Medal, 33rd China Mathematics Olympiad (2017)"
+  },
+  {
+    "objectID": "talks.html",
+    "href": "talks.html",
+    "title": "Talks",
+    "section": "",
+    "text": "Feb 2027 · American Causal Inference Conference (ACIC), Pittsburgh, PA Contributed talk: A robust regression approach to synthetic control with interference\nFeb 2027 · American Causal Inference Conference (ACIC), Pittsburgh, PA Poster: Addressing limited overlap in causal inference with continuous treatments"
+  },
+  {
+    "objectID": "talks.html#upcoming",
+    "href": "talks.html#upcoming",
+    "title": "Talks",
+    "section": "",
+    "text": "Feb 2027 · American Causal Inference Conference (ACIC), Pittsburgh, PA Contributed talk: A robust regression approach to synthetic control with interference\nFeb 2027 · American Causal Inference Conference (ACIC), Pittsburgh, PA Poster: Addressing limited overlap in causal inference with continuous treatments"
+  },
+  {
+    "objectID": "talks.html#past",
+    "href": "talks.html#past",
+    "title": "Talks",
+    "section": "Past",
+    "text": "Past\n\nAug 2026 · Joint Statistical Meetings, Boston, MA Contributed talk: A robust regression approach to synthetic control with interference\nJun 2026 · IMSI: New Horizons on Model Transportability and Data Integration, Chicago, IL Poster and lightning talk: Learning individualized treatment rules for a target population with right-censored survival outcomes\nApr 2026 · Duke Industry Statistics Symposium, Cary, NC Poster: A robust regression approach to synthetic control with interference\nApr 2026 · Duke Statistics department poster event Poster: Causal inference with ordinal outcomes: copula-based identification, estimation and sensitivity analysis\nMar 2026 · ENAR Spring Meeting, Indianapolis, IN Contributed talk: A robust regression approach to synthetic control with interference\nMar 2026 · Duke Biostatistics 900 seminar Talk: Causal inference with ordinal outcomes: copula-based identification, estimation and sensitivity analysis\nJul 2025 · 3rd Joint Conference on Statistics and Data Science in China, Hangzhou Contributed talk: Learning individualized treatment rules for a target population with right-censored survival outcomes\nJul 2024 · 2nd Joint Conference on Statistics and Data Science in China, Kunming Contributed talk: A robust regression approach to synthetic control with interference\nJun 2024 · 8th Peking–Tsinghua Joint Statistics Colloquium, Tsinghua University Poster and lightning talk: A robust regression approach to synthetic control with interference (Best Poster Award)\nJun 2024 · 25th Youth Probability and Statistics Conference, China Contributed talk: A robust regression approach to synthetic control with interference"
+  }
+]
