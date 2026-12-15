@@ -1,50 +1,6 @@
-type = "card"
+type = "publication"
 title = "Research"
-description = "Selected research projects."
-
-[[items]]
-title = "Limited overlap with continuous treatments"
-subtitle = "Advisors: Fan Li, Duke University; Peng Ding, University of California, Berkeley"
-date = "May 2026 – Present"
-content = """
-- Traced unstable dose–response estimation to limited overlap; proposed a curve-overlap framework and introduced overlap indices to measure overlap; identified two ways curve overlap fails despite pointwise overlap holding and showed that standard design models, such as the normal linear model and its natural extensions, can easily lose it.
-- Characterized all target populations with curve overlap and derived the variance-optimal overlap population, which extends overlap weighting to curves by excluding profiles without curve overlap and down-weighting weak ones.
-- Generalized optimal trimming to continuous treatments with a closed-form, distribution-adaptive rule, also useful for binary treatments.
-- Developed design-stage diagnostics to assess curve overlap and guide the choice of both the target population and the treatment range.
-- Developed kernel-smoothed overlap- and trimming-weighted estimators that greatly improve robustness in a simulated job-training study and extensive numerical experiments.
-- Led core theory and methodological development; drafted and revised the manuscript.
-"""
-
-[[items]]
-title = "Synthetic control with interference"
-subtitle = "Advisor: Wang Miao, Peking University"
-date = "Sep 2022 – Nov 2026"
-content = """
-- Developed a novel robust regression perspective to address potential interference in comparative case studies, casting interference effects as a sparse outlier vector in an otherwise linear model and identifying both direct and interference effects with only coarse sparsity information about the interference structure; complemented the synthetic control literature on unknown, contaminated donor pools.
-- Developed identification conditions and a two-stage estimation procedure with theoretical guarantees under a wide variety of asymptotic regimes and panel data structures.
-- Evaluated the impact of the US embassy relocation to Jerusalem on conflict levels in Middle Eastern countries and of Beijing's orange-alert air quality policy on PM2.5 concentrations, providing insights into interference effects.
-- Led core theory and methodological development; independently completed data collection, cleaning, and analysis; drafted the initial manuscript and led the revision process.
-
-Paper: [Journal of the American Statistical Association](https://doi.org/10.1080/01621459.2026.2761034) · [arXiv](https://arxiv.org/abs/2411.01249)
-"""
-
-[[items]]
-title = "Causal inference with ordinal outcomes"
-subtitle = "Advisor: Fan Li, Duke University"
-date = "Feb – May 2026"
-content = """
-- Built a cross-world copula framework to identify, estimate, and assess the sensitivity of otherwise unidentifiable individual treatment-benefit probabilities; interpreted the sensitivity parameter via ordinal regression models.
-- Derived efficient influence functions and one-step estimators that allow flexibly learned nuisance functions; developed sensitivity analyses for the copula and unmeasured confounding, bridging partial identification and point estimation.
-- Led core theory and methods; conducted simulations and a China Family Panel Studies analysis of psychological health; drafted the manuscript and developed the R package `ordinalCI`.
-
-Paper: [arXiv](https://arxiv.org/abs/2605.11415) · Software: [ordinalCI](https://github.com/xiaoshiziguoer/ordinalCI)
-"""
-
-[[items]]
-title = "Generalizing treatment rules for survival outcomes"
-subtitle = "Advisor: Guanhua Chen, University of Wisconsin–Madison"
-date = "Jul 2024 – Present"
-content = """
-- Developed distributional covariate balancing weights that jointly address confounding, covariate shift, and censoring when generalizing ITRs to a target population; connected classical Kaplan–Meier redistribution with modern covariate balancing to design robust weights for causal survival analysis.
-- Led core methods; conducted simulations, analyzed MIMIC-IV data, and drafted working papers.
-"""
+description = "Underlined authors contributed equally."
+source = "publications.bib"
+published_title = "Journal Articles"
+preprint_title = "Manuscripts"

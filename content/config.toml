@@ -36,12 +36,6 @@ target = "about"
 href = "/"
 
 [[navigation]]
-title = "Publications"
-type = "page"
-target = "publications"
-href = "/publications"
-
-[[navigation]]
 title = "Research"
 type = "page"
 target = "research"

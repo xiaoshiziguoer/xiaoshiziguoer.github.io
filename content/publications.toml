@@ -1,6 +1,0 @@
-type = "publication"
-title = "Publications"
-description = "Underlined authors contributed equally."
-source = "publications.bib"
-published_title = "Journal Articles"
-preprint_title = "Manuscripts"
